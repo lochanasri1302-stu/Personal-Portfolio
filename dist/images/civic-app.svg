@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Civic Issue Reporting and Tracking Web Application UI illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191512"/>
+      <stop offset="100%" stop-color="#0f0f10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="35%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#39312c" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+
+  <!-- Browser frame -->
+  <g transform="translate(52,38)">
+    <rect width="696" height="374" rx="16" fill="#171718" stroke="#4a3a2f" stroke-width="1.5"/>
+    <rect width="696" height="36" rx="16" fill="#201d1b"/>
+    <rect y="20" width="696" height="16" fill="#201d1b"/>
+    <circle cx="22" cy="18" r="5" fill="#f97316"/>
+    <circle cx="38" cy="18" r="5" fill="#fdba74" opacity="0.7"/>
+    <circle cx="54" cy="18" r="5" fill="#57534e"/>
+    <rect x="78" y="10" width="210" height="16" rx="8" fill="#141414" stroke="#39312c"/>
+    <text x="92" y="21.5" fill="#a3a3a3" font-family="Courier New, monospace" font-size="9.5">civic-track.app/issues</text>
+
+    <!-- Map panel -->
+    <g transform="translate(22,56)">
+      <rect width="388" height="296" rx="12" fill="#121213" stroke="#39312c"/>
+      <!-- stylized city roads -->
+      <path d="M 0 90 L 388 125 M 0 210 L 388 175 M 96 0 L 120 296 M 248 0 L 218 296 M 325 0 L 348 296" stroke="#2c2622" stroke-width="6" fill="none"/>
+      <path d="M 40 296 Q 170 210 388 60" stroke="#f97316" stroke-opacity="0.22" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+      <!-- City block accents -->
+      <rect x="132" y="128" width="76" height="44" rx="6" fill="#1c1917" stroke="#39312c"/>
+      <rect x="260" y="34" width="54" height="58" rx="6" fill="#1c1917" stroke="#39312c"/>
+      <rect x="28" y="124" width="58" height="62" rx="6" fill="#1c1917" stroke="#39312c"/>
+      <rect x="242" y="212" width="78" height="54" rx="6" fill="#1c1917" stroke="#39312c"/>
+
+      <!-- Map pins -->
+      <g transform="translate(112,92)">
+        <circle r="24" fill="#f97316" opacity="0.16"/>
+        <circle r="11" fill="#f97316"/>
+        <circle r="4.5" fill="#111"/>
+      </g>
+      <g transform="translate(232,162)">
+        <circle r="18" fill="#fdba74" opacity="0.16"/>
+        <circle r="9" fill="#fdba74"/>
+        <circle r="3.5" fill="#111"/>
+      </g>
+      <g transform="translate(332,96)">
+        <circle r="14" fill="#22c55e" opacity="0.18"/>
+        <circle r="7.5" fill="#4ade80"/>
+        <circle r="3" fill="#111"/>
+      </g>
+      <g transform="translate(158,238)">
+        <circle r="18" fill="#f97316" opacity="0.16"/>
+        <circle r="8.5" fill="#f97316"/>
+        <circle r="3.2" fill="#111"/>
+      </g>
+
+      <!-- Floating badge -->
+      <rect x="14" y="14" width="136" height="28" rx="14" fill="#201d1b" stroke="#f97316" stroke-opacity="0.6"/>
+      <circle cx="30" cy="28" r="4" fill="#f97316"/>
+      <text x="42" y="32" fill="#fdba74" font-family="Courier New, monospace" font-size="10.5" font-weight="bold">LIVE ISSUE MAP</text>
+    </g>
+
+    <!-- Priority Queue Panel -->
+    <g transform="translate(428,56)">
+      <text x="0" y="14" fill="#fdba74" font-family="Courier New, monospace" font-size="11" font-weight="bold">PRIORITY QUEUE</text>
+
+      <!-- Card 1 High -->
+      <rect y="28" width="246" height="72" rx="10" fill="#201d1b" stroke="#f97316" stroke-opacity="0.8"/>
+      <rect x="14" y="42" width="52" height="18" rx="9" fill="#f97316"/>
+      <text x="27" y="54.5" fill="#111" font-family="Courier New, monospace" font-size="9" font-weight="bold">HIGH</text>
+      <text x="76" y="54.5" fill="#f5f5f5" font-family="Courier New, monospace" font-size="10.5" font-weight="bold">Road Damage</text>
+      <rect x="14" y="72" width="218" height="6" rx="3" fill="#322a25"/>
+      <rect x="14" y="72" width="164" height="6" rx="3" fill="#f97316"/>
+      <text x="14" y="92" fill="#a3a3a3" font-family="Courier New, monospace" font-size="8.5">Status: In Progress</text>
+
+      <!-- Card 2 Medium -->
+      <rect y="114" width="246" height="72" rx="10" fill="#1b1a19" stroke="#39312c"/>
+      <rect x="14" y="128" width="56" height="18" rx="9" fill="#fdba74" fill-opacity="0.22" stroke="#fdba74"/>
+      <text x="23" y="140.5" fill="#fdba74" font-family="Courier New, monospace" font-size="9" font-weight="bold">MED</text>
+      <text x="80" y="140.5" fill="#f5f5f5" font-family="Courier New, monospace" font-size="10.5" font-weight="bold">Streetlight Out</text>
+      <rect x="14" y="158" width="218" height="6" rx="3" fill="#322a25"/>
+      <rect x="14" y="158" width="108" height="6" rx="3" fill="#fdba74"/>
+      <text x="14" y="178" fill="#a3a3a3" font-family="Courier New, monospace" font-size="8.5">Status: Assigned</text>
+
+      <!-- Card 3 Resolved -->
+      <rect y="200" width="246" height="72" rx="10" fill="#1b1a19" stroke="#39312c"/>
+      <rect x="14" y="214" width="66" height="18" rx="9" fill="#4ade80" fill-opacity="0.16" stroke="#4ade80"/>
+      <text x="23" y="226.5" fill="#4ade80" font-family="Courier New, monospace" font-size="9" font-weight="bold">DONE</text>
+      <text x="90" y="226.5" fill="#f5f5f5" font-family="Courier New, monospace" font-size="10.5" font-weight="bold">Drainage Fix</text>
+      <rect x="14" y="244" width="218" height="6" rx="3" fill="#322a25"/>
+      <rect x="14" y="244" width="218" height="6" rx="3" fill="#4ade80"/>
+      <text x="14" y="264" fill="#a3a3a3" font-family="Courier New, monospace" font-size="8.5">Status: Resolved</text>
+    </g>
+  </g>
+</svg>
