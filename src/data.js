@@ -24,7 +24,9 @@ export const EDUCATION =
   'B.Tech, Computer Science and Business Systems — Sona College of Technology, Salem. Expected graduation: 2029 · CGPA: 8.58.';
 
 export const CONTACT_ENDPOINT = ''; // form service URL, e.g. from Formspree
+ 
 export const RESUME = `${import.meta.env.BASE_URL}resume.pdf`;
+
 
 export const NAV = ['Home', 'Work', 'About', 'Expertise', 'Experience', 'Resume', 'Contact'];
 
@@ -45,7 +47,9 @@ export const PROJECTS = [
     title: 'Civic Issue Reporting & Tracking Web App',
     badge: 'Team Academic Project',
     category: 'Web',
+
     image: `${import.meta.env.BASE_URL}images/civic-app.svg`,
+
     text: 'A collaborative web application enabling citizens to report local civic issues to relevant government authorities. I contributed ideas to prioritize complaints by seriousness and proposed a resolution-tracking flow so citizens can monitor issue progress.',
     highlights: [
       'Severity-based complaint prioritization for timely government action',
@@ -60,7 +64,9 @@ export const PROJECTS = [
     title: 'Tata Data Visualization — Power BI Dashboard',
     badge: 'Internship Work · Tata',
     category: 'Data Viz',
+
     image: `${import.meta.env.BASE_URL}images/powerbi-dashboard.svg`,
+
     text: 'Explored business data visualization concepts and executive dashboard design using Power BI during the Tata Data Visualization Internship—focusing on turning raw datasets into clear, decision-ready visuals.',
     highlights: [
       'Designed clear KPI layouts and interactive Power BI views',
@@ -75,7 +81,9 @@ export const PROJECTS = [
     title: 'Deloitte Virtual Internship — Tableau Analytics',
     badge: 'Virtual Internship · Deloitte',
     category: 'Data Viz',
+
     image: `${import.meta.env.BASE_URL}images/tableau-analytics.svg`,
+
     text: 'Gained hands-on exposure to data visualization and dashboard creation with Tableau as part of Deloitte’s Virtual Internship, organizing multi-dimensional data into engaging, easy-to-scan analytical stories.',
     highlights: [
       'Built structured Tableau dashboards with clean visual encoding',
@@ -90,7 +98,9 @@ export const PROJECTS = [
     title: 'Future Interns — Data Science & Analytics',
     badge: 'Internship · Future Interns',
     category: 'Analytics',
+
     image: `${import.meta.env.BASE_URL}images/data-science.svg`,
+
     text: 'Participated in structured data science and analytics internship activities—strengthening foundational thinking in exploratory data analysis, problem framing, and Python-backed analytical workflows.',
     highlights: [
       'Practiced foundational data science and analytics workflows',
@@ -133,7 +143,9 @@ export const CERTIFICATIONS = [
   ['Anthropic',  'Claude Code in Action', 'Completed'],
   ['Tata', 'GenAI Data Analytics Job Simulation', 'Completed'],
   ['Microsoft',  'Explore the analytics process that turns data into insights', 'Completed'],
+
   ['Microsoft',  'Get started building with Power BI', 'Completed']
+
 ];
 
 export const LINKS = [

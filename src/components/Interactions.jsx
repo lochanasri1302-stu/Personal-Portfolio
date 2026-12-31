@@ -190,47 +190,65 @@ export function MenuFromButton({ onNavigate }) {
 
   useEffect(() => {
     const onKey = (e) => { if (e.key === 'Escape') setOpen(false); };
-    const onPointerDown = (e) => {
+    const onClick = (e) => {
       if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpen(false);
     };
     document.addEventListener('keydown', onKey);
-    document.addEventListener('pointerdown', onPointerDown);
+    document.addEventListener('pointerdown', onClick);
     return () => {
       document.removeEventListener('keydown', onKey);
-      document.removeEventListener('pointerdown', onPointerDown);
+      document.removeEventListener('pointerdown', onClick);
     };
   }, []);
 
-  const navItems = ['Home', 'Work', 'About', 'Expertise', 'Experience', 'Resume', 'Contact'];
+  const actions = [
+    { label: 'GitHub', icon: Github, href: PROFILE.github, external: true },
+    { label: 'LinkedIn', icon: Linkedin, href: PROFILE.linkedin, external: true },
+    { label: 'Email Me', icon: Mail, href: PROFILE.emailHref },
+    { label: 'Resume PDF', icon: Download, href: RESUME, download: true },
+  ];
 
   return (
-    <div
-      className={`mfb-wrap ${open ? 'open' : ''}`}
-      ref={wrapRef}
-      onPointerDown={(e) => e.stopPropagation()}
-    >
+    <div className={`mfb-wrap ${open ? 'open' : ''}`} ref={wrapRef}>
       <div className="mfb-items" aria-hidden={!open}>
-        {navItems.map((tab, i) => (
-          <button
-            key={tab}
-            type="button"
-            className="mfb-item"
-            style={{ '--i': navItems.length - 1 - i }}
-            tabIndex={open ? 0 : -1}
-            onClick={() => {
-              onNavigate?.(tab);
-              setOpen(false);
-            }}
-          >
-            <span className="mfb-item-label">{tab}</span>
-          </button>
-        ))}
+        {actions.map((act, i) => {
+          const Icon = act.icon;
+          return (
+            <a
+              key={act.label}
+              href={act.href}
+              target={act.external ? '_blank' : undefined}
+              rel={act.external ? 'noopener noreferrer' : undefined}
+              download={act.download || undefined}
+              className="mfb-item"
+              style={{ '--i': actions.length - i }}
+              tabIndex={open ? 0 : -1}
+              onClick={() => setOpen(false)}
+            >
+              <span className="mfb-item-label">{act.label}</span>
+              <span className="mfb-item-icon"><Icon size={17} /></span>
+            </a>
+          );
+        })}
+        <button
+          type="button"
+          className="mfb-item"
+          style={{ '--i': 0 }}
+          tabIndex={open ? 0 : -1}
+          onClick={() => {
+            setOpen(false);
+            onNavigate?.('Contact');
+          }}
+        >
+          <span className="mfb-item-label">Quick Message</span>
+          <span className="mfb-item-icon"><Mail size={17} /></span>
+        </button>
       </div>
       <button
         type="button"
         className="mfb-trigger"
         aria-expanded={open}
-        aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
+        aria-label={open ? 'Close quick actions menu' : 'Open quick actions menu'}
         onClick={() => setOpen((v) => !v)}
       >
         <Plus size={22} className="mfb-plus" />
@@ -238,6 +256,7 @@ export function MenuFromButton({ onNavigate }) {
     </div>
   );
 }
+
 /* 5. SKELETON HANDOFF — shimmer skeleton morphing smoothly into real content */
 export function SkeletonHandoff({ triggerKey, duration = 260, children }) {
   const [loading, setLoading] = useState(false);
